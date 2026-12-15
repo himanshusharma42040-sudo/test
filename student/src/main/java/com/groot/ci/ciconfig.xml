@@ -1,0 +1,63 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+       
+       <bean class="com.groot.ci.Student" name="st1">
+       
+       <constructor-arg value="1"/>
+       
+       <constructor-arg value="himanshu" />
+       
+       <constructor-arg>
+       
+       <list>
+       
+       <value>hdfc</value>
+       <value>BoB</value>
+       <value>SBI</value>
+       <value>PNB</value>
+       
+       </list>
+       
+       </constructor-arg>
+       
+       <constructor-arg>
+       
+       <set>
+       
+       <value>rohit</value>
+       <value>mohit</value>
+       <value>sohit</value>
+       <value>shobhit</value>
+       
+       
+       </set>
+       
+      </constructor-arg>
+      
+      <constructor-arg>
+      
+      <map>
+      
+      <entry key="101"  value="himanshu" />
+      <entry key="102"  value="harish" />
+      <entry key="103"  value="radha" />
+      
+      
+      
+      </map>
+      
+      
+      </constructor-arg>
+       
+       
+       </bean>
+ 
+</beans>
+
